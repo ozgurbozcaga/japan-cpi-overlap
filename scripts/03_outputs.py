@@ -42,9 +42,9 @@ logging.basicConfig(level=logging.INFO,
 log = logging.getLogger(__name__)
 
 # Colour palette — World Bank style
-WB_BLUE      = "#003087"
-WB_LIGHTBLUE = "#009FDA"
-WB_ORANGE    = "#F05023"
+WB_BLUE      = "#002244"
+WB_LIGHTBLUE = "#0071BC"
+WB_ORANGE    = "#F4A261"
 WB_GREEN     = "#00A651"
 WB_GREY      = "#7C8A96"
 WB_LIGHTGREY = "#DCDCDC"
@@ -230,14 +230,14 @@ def fig_coverage_bars(inst_df: pd.DataFrame,
                 f"{v:,.0f} Mt  ({pct:.1f}%)",
                 va="center", ha="left", fontsize=8.5, color="#333333")
 
-    ax.set_xlabel("Covered emissions (Mt CO2eq, 2023)", fontsize=10)
+    ax.set_xlabel("Covered emissions (MtCO₂e, 2023)", fontsize=10)
     ax.set_xlim(0, nat * 1.15)
     ax.set_title("Japan Carbon Pricing: Instrument Coverage (CY2023)",
                  fontsize=12, fontweight="bold", pad=12)
     ax.set_yticks(range(len(items)))
     ax.set_yticklabels(items, fontsize=9.5)
     ax.xaxis.set_major_formatter(FuncFormatter(mt_fmt))
-    ax.grid(axis="x", alpha=0.35, zorder=1)
+    ax.grid(axis="x", alpha=0.25, color="#CCCCCC", zorder=1)
     ax.spines[["top", "right"]].set_visible(False)
 
     fig.text(0.01, -0.02,
@@ -247,9 +247,10 @@ def fig_coverage_bars(inst_df: pd.DataFrame,
              "distribution parameters (sigma ±0.3) and process CO2 attribution (80–100%).",
              fontsize=7.5, color="#555555", wrap=True)
     fig.tight_layout(rect=[0, 0.04, 1, 1])
-    fig.savefig(FIGS / "japan_coverage_bars.png", dpi=180, bbox_inches="tight")
+    fig.savefig(FIGS / "japan_coverage_bars.png", dpi=300, bbox_inches="tight")
+    fig.savefig(FIGS / "japan_coverage_bars.svg", bbox_inches="tight")
     plt.close()
-    log.info("Saved japan_coverage_bars.png")
+    log.info("Saved japan_coverage_bars.png/.svg")
 
 
 # ---------------------------------------------------------------------------
@@ -306,9 +307,10 @@ def fig_overlap_heatmap(mat_pt: pd.DataFrame, instruments: list) -> None:
                  "Cell values: overlap (Mt CO2eq) and share of smaller instrument",
                  fontsize=11, fontweight="bold", pad=10)
     fig.tight_layout()
-    fig.savefig(FIGS / "japan_overlap_matrix_heatmap.png", dpi=180, bbox_inches="tight")
+    fig.savefig(FIGS / "japan_overlap_matrix_heatmap.png", dpi=300, bbox_inches="tight")
+    fig.savefig(FIGS / "japan_overlap_matrix_heatmap.svg", bbox_inches="tight")
     plt.close()
-    log.info("Saved japan_overlap_matrix_heatmap.png")
+    log.info("Saved japan_overlap_matrix_heatmap.png/.svg")
 
 
 # ---------------------------------------------------------------------------
@@ -358,12 +360,12 @@ def fig_uncertainty_ranges(results_df: pd.DataFrame,
                 f"  {pt:.1f} [{lo:.1f}–{hi:.1f}] Mt",
                 ha="left", va="center", fontsize=8.5, color="#444444")
 
-    ax.set_xlabel("Overlap (Mt CO2eq, 2023)", fontsize=10)
+    ax.set_xlabel("Overlap (MtCO₂e, 2023)", fontsize=10)
     ax.set_yticks([])
     ax.set_xlim(-30, 720)
     ax.set_title("Japan Carbon Pricing: Pairwise Overlap Estimates with Uncertainty Ranges",
                  fontsize=11, fontweight="bold", pad=10)
-    ax.grid(axis="x", alpha=0.3, zorder=1)
+    ax.grid(axis="x", alpha=0.25, color="#CCCCCC", zorder=1)
     ax.spines[["top", "right", "left"]].set_visible(False)
 
     legend_patches = [
@@ -379,9 +381,10 @@ def fig_uncertainty_ranges(results_df: pd.DataFrame,
              "Tier 2/3 range reflects 80–100% process CO2 attribution to GX-ETS.",
              fontsize=7.5, color="#555555")
     fig.tight_layout(rect=[0, 0.05, 1, 1])
-    fig.savefig(FIGS / "japan_uncertainty_ranges.png", dpi=180, bbox_inches="tight")
+    fig.savefig(FIGS / "japan_uncertainty_ranges.png", dpi=300, bbox_inches="tight")
+    fig.savefig(FIGS / "japan_uncertainty_ranges.svg", bbox_inches="tight")
     plt.close()
-    log.info("Saved japan_uncertainty_ranges.png")
+    log.info("Saved japan_uncertainty_ranges.png/.svg")
 
 
 # ---------------------------------------------------------------------------

@@ -1,0 +1,138 @@
+sector_label,kt_co2eq,year
+1.A. Fuel Combustion,937943.9184447847,2023
+1.A.1. Energy Industries,409689.16935580585,2023
+1.A.1.a. Public Electricity and Heat Production,366340.9069298968,2023
+1.A.1.b. Petroleum Refining,29189.967254504376,2023
+1.A.1.c. Manufacture of Solid Fuels and Other Energy Industries,14158.29517140466,2023
+1.A.2. Manufacturing Industries and Construction,222928.93530408863,2023
+1.A.2.a. Iron and Steel,112833.0508221505,2023
+1.A.2.b. Non-Ferrous Metals,2819.0702689265395,2023
+1.A.2.c. Chemicals,39340.841548730416,2023
+"1.A.2.d. Pulp, Paper and Print",15384.05273301636,2023
+"1.A.2.e. Food Processing, Beverages and Tobacco",7129.32335286431,2023
+1.A.2.f. Non-metallic Minerals,20682.177362455404,2023
+1.A.2.g. Other,24740.419215945123,2023
+1.A.3. Transport,183564.22175704647,2023
+1.A.3.a. Domestic Aviation,10190.152659559413,2023
+1.A.3.b. Road Transportation,163031.0795470016,2023
+1.A.3.c. Railways,451.30067855071997,2023
+1.A.3.d. Domestic Navigation,9891.688871934723,2023
+1.A.4. Other Sectors,121761.59202784384,2023
+1.A.4.a. Commercial/ Institutional,58632.78737864095,2023
+1.A.4.b. Residential,46383.36970827152,2023
+1.A.4.c. Agriculture/ Forestry/ Fishing,16745.43494093137,2023
+1.B. Fugitive Emissions from Fuels,335.6636233326591,2023
+2. Industrial Processes and Product Use,38579.47768070645,2023
+2.A. Mineral Industry,26839.12206913544,2023
+2.B. Chemical Industry,3182.944969944604,2023
+2.C. Metal Industry,5028.108731640051,2023
+2.D. Non-energy Products from Fuels and Solvent Use,2592.060320032353,2023
+"2.H. Other (Utilization of Carbonated Gas, etc.)",937.2415899539999,2023
+3. Agriculture,379.34134329851054,2023
+3.G. Liming,203.20678473333334,2023
+3.H. Urea Application,176.13455856517717,2023
+"4. Land-Use, Land-Use Change, and Forestry (LULUCF)",-50707.83537541862,2023
+4.A. Forest Land,-57767.71799585275,2023
+4.B. Cropland,4527.632353496316,2023
+4.C. Grassland,653.0126603610757,2023
+4.D. Wetlands,-324.83945355772767,2023
+4.E. Settlements,2953.72915451893,2023
+4.F. Other Land,801.3650315745225,2023
+4.G. Harvest Wood Products,-1550.9181652656534,2023
+4.H. Other,-0.09896069333333334,2023
+5. Waste,9671.724738019258,2023
+5.C. Incineration and Open Burning of Waste (excluding waste for energy purposes),9074.445635803893,2023
+5.E. Decomposition of Fossil-fuel Derived Surfactants,597.2791022153649,2023
+Indirect CO2,1806.5359446649127,2023
+"Total (Excluding LULUCF, Excluding Indirect CO2)",986910.1258301416,2023
+"Total (Including LULUCF, Excluding Indirect CO2)",936202.2904547229,2023
+"Total (Excluding LULUCF, Including Indirect CO2)",988716.6617748066,2023
+"Total (Including LULUCF, Including Indirect CO2)",938008.8263993879,2023
+Source/ Sink,2023.0,2023
+1. Energy,1677.537439009826,2023
+1.A. Fuel Combustion,875.7077914794759,2023
+1.B. Fugitive Emissions from Fuels,801.82964753035,2023
+2. Industrial Processes and Product Use,35.40981768352001,2023
+2.B. Chemical Industry,19.242215056960003,2023
+2.C. Metal Industry,16.167602626560004,2023
+3. Agriculture,24224.7353144233,2023
+3.A. Enteric Fermentation,8635.601646160872,2023
+3.B. Manure Management,2646.3402306957914,2023
+3.C. Rice Cultivation,12914.694149228448,2023
+3.F. Field Burning of Agricultural Residues,28.0992883381886,2023
+"4. Land-Use, Land-Use Change, and Forestry (LULUCF)",87.13471841338722,2023
+4.A. Forest Land,11.634222450246403,2023
+4.B. Cropland,42.38374418744097,2023
+4.C. Grassland,16.555648501072103,2023
+4.E. Settlements,16.561103274627754,2023
+5. Waste,3454.4750337092128,2023
+5.A. Solid Waste Disposal,1534.12263281456,2023
+5.B. Biological Treatment of Solid Waste,76.97773721344,2023
+5.C. Incineration and Open Burning of Waste,9.504388544041813,2023
+5.D. Wastewater Treatment and Discharge,1672.3739779310667,2023
+Total (Excluding LULUCF),29392.157604825858,2023
+Total (Including LULUCF),29479.292323239246,2023
+Source/ Sink,2023.0,2023
+1. Energy,4150.028197537123,2023
+1.A. Fuel Combustion,4149.496421952182,2023
+1.B. Fugitive Emissions from Fuel,0.5317755849406899,2023
+2.Industrial Processes and Product Use,488.79754981260965,2023
+2.B. Chemical Industry,316.5773344954423,2023
+2.E. Electronics Industry,77.57016531716741,2023
+2.G. Other Product Manufacture and Use,94.65005,2023
+3. Agriculture,7760.912223202821,2023
+3.B. Manure Management,3388.9725751575033,2023
+3.D. Agricultural Soils,4364.301954299379,2023
+3.F. Field Burning of Agricultural Residues,7.6376937459385,2023
+"4. Land-Use, Land-Use Change, and Forestry (LULUCF)",419.8764928284168,2023
+4.A. Forest Land,121.25197510341548,2023
+4.B. Cropland,17.12929277037873,2023
+4.C. Grassland,12.311373881633124,2023
+4.E. Settlements,240.6369825018991,2023
+4.F. Other Land,28.546868571090336,2023
+5. Waste,3404.961849042942,2023
+5.B. Biological Treatment of Solid Waste,203.0777986764,2023
+5.C. Incineration and Open Burning of Waste,1187.681588602155,2023
+5.D. Wastewater Treatment and Discharge,1744.121836561626,2023
+Total (Excluding LULUCF),15804.699819595495,2023
+Total (Including LULUCF),16224.576312423911,2023
+Source,2023.0,2023
+2.Industrial Processes and Product Use,31698.0638540176,2023
+2.B. Chemical Industry,87.62646028244171,2023
+2.C. Metal Industry,1.729,2023
+2.E. Electronics Industry,98.25552705657559,2023
+2.F. Product Uses as Substitutes for ODS,31504.544924870585,2023
+2.G. Other Product Manufacture and Use,5.9079418079999995,2023
+Source,2023.0,2023
+2.Industrial Processes and Product Use,3054.9320816555414,2023
+2.B. Chemical Industry,36.71122260204082,2023
+2.E. Electronics Industry,1260.6107125758338,2023
+2.F. Product Uses as Substitutes for ODS,1681.893584,2023
+2.G. Other Product Manufacture and Use,75.71656247766668,2023
+Source,2023.0,2023
+2.Industrial Processes and Product Use,2066.8426914069955,2023
+2.B. Chemical Industry,23.5,2023
+2.C. Metal Industry,216.74050000000003,2023
+2.E. Electronics Industry,345.17342158500446,2023
+2.G. Other Product Manufacture and Use,1481.4287698219912,2023
+Source,2023.0,2023
+2.Industrial Processes and Product Use,206.09157438430054,2023
+2.B. Chemical Industry,13.524000000000004,2023
+2.E. Electronics Industry,192.56757438430054,2023
+Source/ Sink,2023.0,2023
+1. Energy,944107.1477046644,2023
+2. Industrial Processes and Product Use,76129.61524966703,2023
+3. Agriculture,32364.98888092463,2023
+"4. Land-Use, Land-Use Change, and Forestry (LULUCF)",-50200.82416417682,2023
+5. Waste,16531.161620771414,2023
+Indirect CO2,1806.5359446649127,2023
+"Total (Excluding LULUCF, Excluding Indirect CO2)",1069132.9134560276,2023
+"Total (Including LULUCF, Excluding Indirect CO2)",1018932.0892918507,2023
+"Total (Excluding LULUCF, Including Indirect CO2)",1070939.4494006925,2023
+"Total (Including LULUCF, Including Indirect CO2)",1020738.6252365157,2023
+Source,2023.0,2023
+International Aviation,22061.641081074446,2023
+International Navigation,14652.3921718559,2023
+International Bunker Total,36714.03325293034,2023
+"National GHG Emissions (Excluding LULUCF, Including Indirect CO2)",1070939.4494006925,2023
+Ratio to National GHG Emissions,0.03428208128244398,2023
